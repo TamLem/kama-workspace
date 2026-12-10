@@ -1,0 +1,163 @@
+.markdown-editor {
+  --editor-height: 108px;
+  min-width: 0;
+  border: 1px solid #d7ded8;
+  border-radius: 7px;
+  background: white;
+}
+
+.markdown-editor:focus-within {
+  border-color: #77a58d;
+  box-shadow: 0 0 0 2px #e0eee4;
+}
+
+.markdown-notes { --editor-height: 245px; }
+
+.markdown-toolbar,
+.markdown-controls,
+.markdown-modes,
+.markdown-link-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.markdown-toolbar {
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 7px 9px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 6px 6px 0 0;
+  background: #f5f8f5;
+}
+
+.markdown-toolbar button,
+.markdown-toolbar select,
+.markdown-link-tools button {
+  min-height: 32px;
+  min-width: 32px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: #3b4f43;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.markdown-toolbar select { padding-right: 27px; }
+.markdown-toolbar button:hover,
+.markdown-link-tools button:hover { background: #e6efe7; }
+.markdown-toolbar button[aria-pressed='true'] { background: #ddece1; color: #14533e; }
+.markdown-toolbar button:disabled { opacity: .35; }
+.markdown-modes button { font-weight: 600; }
+
+.markdown-link-tools {
+  padding: 7px 9px;
+  border-bottom: 1px solid var(--line);
+}
+
+.markdown-link-tools input,
+#resource-dialog .markdown-link-tools input {
+  flex: 1 1 165px;
+  min-height: 32px;
+  margin: 0;
+  padding: 6px 8px;
+  font-size: 14px;
+}
+
+.markdown-label { margin-bottom: 8px; font-size: 13px; font-weight: 600; }
+.markdown-label span { color: var(--muted); font-weight: 400; }
+.markdown-message { padding: 5px 12px 10px; color: #875022; font-size: 13px; }
+
+.markdown-visual .ProseMirror,
+.markdown-editor .markdown-source,
+.markdown-preview {
+  width: 100%;
+  min-height: var(--editor-height);
+  max-height: min(55dvh, 480px);
+  overflow-y: auto;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 0 0 6px 6px;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.markdown-editor .markdown-source {
+  display: block;
+  margin: 0;
+  resize: vertical;
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.markdown-visual .ProseMirror:focus,
+.markdown-editor .markdown-source:focus,
+.markdown-preview:focus { outline: none; }
+
+.markdown-preview-empty { color: var(--muted); }
+
+.markdown-visual.is-empty .ProseMirror::before {
+  position: absolute;
+  color: #6c7d71;
+  content: attr(data-placeholder);
+  pointer-events: none;
+}
+
+.markdown-body { color: var(--ink); overflow-wrap: anywhere; font-size: 15px; line-height: 1.65; }
+.markdown-body p,
+.comment .markdown-body p,
+.info-item .markdown-body p {
+  margin: 0 0 .65em;
+  font-size: inherit;
+  line-height: inherit;
+  white-space: pre-wrap;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin: .9em 0 .35em;
+  color: #20382c;
+  font-size: 1.05em;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: normal;
+}
+
+.markdown-body h1 { font-size: 1.4em; }
+.markdown-body h2 { font-size: 1.25em; }
+.markdown-body h3 { font-size: 1.12em; }
+.markdown-body ol, .markdown-body ul { margin: .5em 0 .7em; padding-inline-start: 1.7em; }
+.markdown-body blockquote {
+  margin: .7em 0;
+  padding-inline-start: 13px;
+  border-inline-start: 3px solid #b6d0be;
+  color: #506458;
+}
+
+.markdown-body code {
+  padding: .1em .3em;
+  border-radius: 3px;
+  background: #eaf1eb;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: .9em;
+}
+
+.markdown-body pre {
+  margin: .65em 0;
+  padding: 10px 12px;
+  border-radius: 5px;
+  background: #eef3ef;
+  white-space: pre-wrap;
+}
+
+.markdown-body pre code { padding: 0; background: transparent; }
+.markdown-body hr { border: 0; border-top: 1px solid var(--line); }
+.markdown-body a,
+.info-item .markdown-body a { display: inline; margin: 0; font-size: inherit; text-decoration: underline; }
+.markdown-body .markdown-image { color: var(--muted); font-style: italic; }
+.markdown-body > :first-child, .markdown-body .ProseMirror > :first-child { margin-top: 0; }
+.markdown-body > :last-child, .markdown-body .ProseMirror > :last-child, .markdown-body li > :last-child { margin-bottom: 0; }

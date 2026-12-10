@@ -1,0 +1,759 @@
+{
+  "cohort": "KAMA 2026 Round 1",
+  "sourceUrl": "https://apply.kama.et/apply/cohorts/kama-cohort-1",
+  "retrievedOn": "2026-11-28",
+  "deadline": "2027-01-07",
+  "enterprises": [
+    {
+      "id": "ethiopian-airlines-group",
+      "name": "Ethiopian Airlines Group",
+      "code": "EAG",
+      "sector": "Aviation & logistics",
+      "count": 3
+    },
+    {
+      "id": "ethiopian-electric-utility",
+      "name": "Ethiopian Electric Utility",
+      "code": "EEU",
+      "sector": "Energy",
+      "count": 2
+    },
+    {
+      "id": "development-bank-of-ethiopia",
+      "name": "Development Bank of Ethiopia",
+      "code": "DBE",
+      "sector": "Finance",
+      "count": 3
+    },
+    {
+      "id": "ethiopian-agricultural-business-corporation",
+      "name": "Ethiopian Agricultural Business Corporation",
+      "code": "EABC",
+      "sector": "Agriculture",
+      "count": 3
+    },
+    {
+      "id": "ethio-engineering-group",
+      "name": "Ethio Engineering Group",
+      "code": "EEG",
+      "sector": "Manufacturing",
+      "count": 2
+    },
+    {
+      "id": "faydaverse-digital-solutions-enterprise",
+      "name": "FaydaVerse Digital Solutions Enterprise",
+      "code": "FAYDAVERSE",
+      "sector": "Digital identity",
+      "count": 3
+    },
+    {
+      "id": "ethiopian-tourist-trading-enterprise",
+      "name": "Ethiopian Tourist Trading Enterprise",
+      "code": "ETTE",
+      "sector": "Tourism & trade",
+      "count": 2
+    },
+    {
+      "id": "toppan-security-ethiopia",
+      "name": "TOPPAN Security Ethiopia",
+      "code": "TOPPAN",
+      "sector": "Security printing",
+      "count": 3
+    }
+  ],
+  "challenges": [
+    {
+      "id": "2c54a940-413e-4d73-9b4e-6cd2ce210e18",
+      "code": "EAG-01",
+      "enterpriseId": "ethiopian-airlines-group",
+      "enterprise": "Ethiopian Airlines Group",
+      "sector": "Aviation & logistics",
+      "title": "Every connecting bag seen in time",
+      "question": "How can we see every connecting bag, and the people and equipment it needs, before it misses its flight?",
+      "summary": "See every connecting bag before it misses its flight. About 30,000 bags change planes at Addis Ababa every day. Ethiopian Airlines already mishandles far fewer bags than the global average. The opportunity is to see a bag at risk while there is still time to move it.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "About 30,000 bags change planes at Addis Ababa every day. Ethiopian Airlines already mishandles far fewer bags than the global average. The opportunity is to see a bag at risk while there is still time to move it.\n\nKey facts:\n• ~30,000 bags change planes at Addis Ababa every day\n• 1.86 vs 4.9 mishandled bags per 1,000 passengers: Ethiopian Airlines at Addis Ababa, against the global average (SITA)\n• 39% of mishandled bags worldwide go wrong at the transfer; the average cost of one mishandled bag is $260\n\nSources: Ethiopian Airlines; SITA Baggage IT Insights 2026.\n\nWhere it has been done:\n• Qatar Aviation Services, Doha – Predicting missed connections: −10% misconnections\n• Thai Airways, Bangkok – Rebooking a missed bag: 3 minutes to 1 second\n• SITA – Tracking at loading: mishandling improved 38–66%\nSources: IATA-hosted presentation, 2019; SITA, 2026 and 2019."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Every transfer bag is matched to its next flight automatically, and a bag at risk raises an alert while there is still time to move it.\n\nWhat the twelve-week pilot measures:\n• Transfer bags matched automatically (Ethiopian Airlines’ target: 95%)\n• Transfer bags left behind, against control flights\n• Changes made to stands, gates and resources after an alert, counted\n• Staff hours spent preparing transfer bag lists"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Addis hub transfer bags only.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What Ethiopian Airlines makes available:\n• The Addis hub as test site\n• Baggage and ground data\n• Ground and operations experts\n\nWhat KAMA offers:\n• Immersion: four weeks inside Ethiopian Airlines in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside Ethiopian Airlines in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-airlines-group#challenge-2c54a940-413e-4d73-9b4e-6cd2ce210e18"
+    },
+    {
+      "id": "7b0a0901-7574-495b-b81d-c8d9f4e62a9f",
+      "code": "EAG-02",
+      "enterpriseId": "ethiopian-airlines-group",
+      "enterprise": "Ethiopian Airlines Group",
+      "sector": "Aviation & logistics",
+      "title": "A disruption seen before it spreads",
+      "question": "How can the operations team see a disruption coming, early enough to protect the connections?",
+      "summary": "See a disruption coming before it spreads across the network. When one aircraft or crew is late, the flights waiting for it leave late too. The earlier it is seen, the more connections across Ethiopian Airlines’ 150 international destinations can be protected.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "When one aircraft or crew is late, the flights waiting for it leave late too. The earlier it is seen, the more connections across Ethiopian Airlines’ 150 international destinations can be protected.\n\nKey facts:\n• 150 international destinations connected through one hub\n• 20.7M passengers in 2025/26\n• 46% of delay minutes in Europe are knock-on: a flight late because its aircraft or crew arrived late\n\nSources: Ethiopian Airlines, FY2025/26 results; EUROCONTROL, 2024.\n\nWhere it has been done:\n• Lufthansa and SWISS – Capacity forecast 40% more accurate, two hours ahead\n• American Airlines – Hub tool prevented ~1,000 cancellations (as reported by the airline)\n• Europe – 46% of delay minutes are knock-on\nSources: Google Cloud / Lufthansa, 2022; American Airlines, 2023; EUROCONTROL, 2024."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Signals the airline already receives are read together, and the operations team gets an early, explained warning of which flights a disruption will reach. People decide; the tool advises.\n\nWhat the twelve-week pilot measures:\n• Hours of warning on past disruptions in the records\n• Alerts that were right, and disruptions caught\n• The share of Ethiopian Airlines’ delay minutes that are knock-on, measured in the pilot\n• Alerts the operations team found useful"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Past records first, then alongside live work with no live decisions changed; the tool advises.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What Ethiopian Airlines makes available:\n• Two years of operations and delay records\n• Read access to chosen systems\n• An operations-centre counterpart\n\nWhat KAMA offers:\n• Immersion: four weeks inside Ethiopian Airlines in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside Ethiopian Airlines in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-airlines-group#challenge-7b0a0901-7574-495b-b81d-c8d9f4e62a9f"
+    },
+    {
+      "id": "7d6a1b14-afde-4024-9f00-13220b65ae49",
+      "code": "EAG-03",
+      "enterpriseId": "ethiopian-airlines-group",
+      "enterprise": "Ethiopian Airlines Group",
+      "sector": "Aviation & logistics",
+      "title": "A payment network for all of Africa",
+      "question": "How can any African business get paid across borders on the network Ethiopian Airlines already runs?",
+      "summary": "Open Ethiopian Airlines’ payment network to all of Africa. Paying across African borders is slow and costly. Ethiopian Airlines already accepts mobile-money payments in 18 countries for its own tickets. That network can now be opened to other businesses.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Paying across African borders is slow and costly. Ethiopian Airlines already accepts mobile-money payments in 18 countries for its own tickets. That network can now be opened to other businesses.\n\nKey facts:\n• $1.4tn moved through mobile money in sub-Saharan Africa in 2025\n• 18 countries · 9 schemes countries · mobile-money schemes already live on Ethiopian Airlines’ network\n• 25.7% the cost of sending $200 from Senegal to Mali\n\nSources: GSMA, 2026; Ethiopian Airlines payment options, Oct 2026; World Bank, 2025.\n\nWhere it has been done:\n• telebirr, Ethiopia – A telecom network turned payment service: 60.6M customers\n• M-Pesa, Kenya – 43.7M active users; already an Ethiopian partner\n• AirAsia’s BigPay – An airline-built payment business needs a partner\nSources: Ethio Telecom, 2026; Safaricom, 2026; Capital A."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "A pan-African payment service on Ethiopian Airlines’ network: businesses collect from customers in other countries on their own mobile money, with PAPSS (the Pan-African Payment and Settlement System) carrying the bank-to-bank leg. Ticket sales stay out of scope.\n\nWhat the twelve-week pilot measures:\n• First non-airline payments settled end to end in two countries\n• Settlement time, against the current route\n• Total cost per payment, against the current route\n• A costed licensing path, country by country"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Ticket sales out of scope; no licence promised; a licensed partner is the likely route.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What Ethiopian Airlines makes available:\n• The 18-country payment network\n• Its payment partners\n• A payments counterpart\n• Brand and loyalty reach\n\nWhat KAMA offers:\n• Immersion: four weeks inside Ethiopian Airlines in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside Ethiopian Airlines in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-airlines-group#challenge-7d6a1b14-afde-4024-9f00-13220b65ae49"
+    },
+    {
+      "id": "2a47077e-5bec-4198-ba21-de9463dc452d",
+      "code": "EEU-01",
+      "enterpriseId": "ethiopian-electric-utility",
+      "enterprise": "Ethiopian Electric Utility",
+      "sector": "Energy",
+      "title": "Find where a line has failed",
+      "question": "How can the desk see where on the line a fault is, in minutes, so the crew drives straight to it?",
+      "summary": "Find where a power line has failed, before the repair crew leaves. When a medium-voltage line fails, SCADA already shows the desk which line has tripped. The next step is to show where on that line, so the crew drives straight to it. In Addis Ababa this happens about 50 times a day.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "When a medium-voltage line fails, SCADA already shows the desk which line has tripped. The next step is to show where on that line, so the crew drives straight to it. In Addis Ababa this happens about 50 times a day.\n\nKey facts:\n• ~50 a day medium-voltage line interruptions in Addis Ababa (18,849 in 2019/20)\n• 2 of 3 hours of one outage went to locating the fault, on one feeder studied by Arba Minch University\n• Addis + 7 towns already have SCADA (the control-room monitoring system), which shows which line has failed\n\nSources: EEU, in the World Bank ADELE appraisal; Arba Minch University, 2024; EEU and World Bank, 2025.\n\nWhere it has been done:\n• Elektro, Brazil – Fault-location time halved, outage time −10%\n• Electricity North West, UK – Faults found 20+ minutes faster with line sensors\n• Kenya Power – Buying communicating fault indicators (2025)\nSources: EPRI; Electricity North West; Kenya Power tender, 2025."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Building on SCADA, the desk sees the faulted point on the map from customer calls, smart meters that have gone silent, substation records and line sensors where needed. The crew leaves knowing where to go.\n\nWhat the twelve-week pilot measures:\n• Time from the line tripping to the fault located\n• Faults located from the desk before the crew leaves\n• Restoration time, against control feeders"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Builds on existing SCADA; finds where on the line, on 3–5 pilot feeders.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EEU makes available:\n• Network map\n• SCADA and substation records\n• Call and smart-meter data\n• 3–5 pilot feeders\n\nWhat KAMA offers:\n• Immersion: four weeks inside EEU in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EEU in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-electric-utility#challenge-2a47077e-5bec-4198-ba21-de9463dc452d"
+    },
+    {
+      "id": "f624b16e-d4d4-44b3-bbc9-f0797a8a4178",
+      "code": "EEU-02",
+      "enterpriseId": "ethiopian-electric-utility",
+      "enterprise": "Ethiopian Electric Utility",
+      "sector": "Energy",
+      "title": "Know every transformer’s load",
+      "question": "How can we know the load on every transformer, and act before it burns out?",
+      "summary": "Know every transformer’s load, and act before it is overloaded. About 1,000 of EEU’s transformers are already metered for their load. Knowing the load on every transformer would let each new customer be connected to the right one, and overloaded units be relieved in time. In Addis Ababa, overload is the leading recorded cause of transformer burn-out (about 227 a year).",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "About 1,000 of EEU’s transformers are already metered for their load. Knowing the load on every transformer would let each new customer be connected to the right one, and overloaded units be relieved in time. In Addis Ababa, overload is the leading recorded cause of transformer burn-out (about 227 a year).\n\nKey facts:\n• 227 a year transformers burnt out in Addis Ababa; overload the leading cause (34%)\n• 182 feeders overloaded, found by EEU’s own master plan (Addis)\n• ~1,000 of 71,610 transformers already metered for their load\n\nSources: EEU Addis records, 2020–2023; EEU master plan, 2026; National Energy Compact.\n\nWhere it has been done:\n• Tata Power-DDL, Delhi – Transformer failure rate from 11% to under 1%; load monitoring was one of several measures\n• India – Transformer meters installed for a median of about $340\nEEU, Hawassa: per-phase meters already let staff act before overload.\nSources: Tata Power-DDL; India smart metering data; World Bank, 2025."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Know which transformers are near their limit before connecting new customers, and rebalance or upgrade them in time, starting from the 1,000 already metered.\n\nWhat the twelve-week pilot measures:\n• Load known for every transformer in the pilot district\n• Overloaded transformers found and acted on before they fail\n• Every new connection checked against the transformer’s load"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Starts from the ~1,000 metered transformers; burn-out reduction is tracked after the pilot, not promised.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EEU makes available:\n• Transformer register\n• Data from ~1,000 metered transformers\n• Customer-to-transformer records\n• One pilot district\n\nWhat KAMA offers:\n• Immersion: four weeks inside EEU in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EEU in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-electric-utility#challenge-f624b16e-d4d4-44b3-bbc9-f0797a8a4178"
+    },
+    {
+      "id": "e696f10f-3636-4f53-98f3-485fbefa21be",
+      "code": "DBE-01",
+      "enterpriseId": "development-bank-of-ethiopia",
+      "enterprise": "Development Bank of Ethiopia",
+      "sector": "Finance",
+      "title": "Trouble seen before a missed payment",
+      "question": "How can we see a loan heading for trouble while there is still time to help the borrower?",
+      "summary": "See a loan heading for trouble before a payment is missed. Today a loan is formally flagged once a payment is 30 days late, the standard practice. The earlier signs are already in the bank’s records. The opportunity is to use them to flag a loan sooner, while there is still time to help the borrower.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Today a loan is formally flagged once a payment is 30 days late, the standard practice. The earlier signs are already in the bank’s records. The opportunity is to use them to flag a loan sooner, while there is still time to help the borrower.\n\nKey facts:\n• 30 days past due: when a loan is formally flagged today\n• ETB 102bn loan book to watch\n\nSources: DBE audited financial statements, FY2024/25.\n\nWhere it has been done:\n• India’s central bank – Three flag stages: 1–30, 31–60, 61–90 days overdue\n• Development banks – None has yet published a measured result\nDBE: would be among the first.\nSources: Reserve Bank of India."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "The method reads the bank’s own records forward and flags a loan early, with a reason a credit committee would recognise.\n\nWhat the twelve-week pilot measures:\n• Days before the first missed payment each past problem loan is flagged\n• Loans flagged correctly, and flags that were not needed\n• Days earlier than the bank’s current watch list, for the same loans"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Past loans first, then alongside normal monitoring; read-only access in Ethiopia.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What DBE makes available:\n• Repayment history for project and term loans\n• Read-only loan data access, in Ethiopia\n• A credit-risk counterpart\n\nWhat KAMA offers:\n• Immersion: four weeks inside DBE in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside DBE in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/development-bank-of-ethiopia#challenge-e696f10f-3636-4f53-98f3-485fbefa21be"
+    },
+    {
+      "id": "91485c4a-83f8-4f55-8797-3447930bbad6",
+      "code": "DBE-02",
+      "enterpriseId": "development-bank-of-ethiopia",
+      "enterprise": "Development Bank of Ethiopia",
+      "sector": "Finance",
+      "title": "Less waiting for a lending decision",
+      "question": "How can we cut the waiting in a lending decision without weakening the appraisal?",
+      "summary": "Shorten the time to a lending decision, with the same careful appraisal. A lending decision waits on documents from several outside offices (land, building permit, utilities, environmental approval) and on a feasibility study. The pilot will time each step, to show where a file waits longest.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "A lending decision waits on documents from several outside offices (land, building permit, utilities, environmental approval) and on a feasibility study. The pilot will time each step, to show where a file waits longest.\n\nNo figure is printed for this challenge: the baseline is measured in the pilot’s first weeks, with the enterprise.\n\nNo measured precedent is printed for this challenge. Applicants must still show where their approach, or its core, has worked."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Every step of a file is timed, documents are requested and checked in parallel, and the applicant sees what is missing.\n\nWhat the twelve-week pilot measures:\n• Every step of a file timed\n• Days from complete file to decision, against the baseline\n• Share of files complete at first submission\n• Appraisal standards held, checked by the credit committee"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: One product and one district; appraisal standards held.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What DBE makes available:\n• One product and one district\n• The checklist and file records\n• Fayda identity checks\n• The collateral registry\n\nWhat KAMA offers:\n• Immersion: four weeks inside DBE in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside DBE in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/development-bank-of-ethiopia#challenge-91485c4a-83f8-4f55-8797-3447930bbad6"
+    },
+    {
+      "id": "387f1d51-c133-4a8b-9695-22afaad75529",
+      "code": "DBE-03",
+      "enterpriseId": "development-bank-of-ethiopia",
+      "enterprise": "Development Bank of Ethiopia",
+      "sector": "Finance",
+      "title": "Appraisals on current evidence",
+      "question": "How can every appraisal use today’s data, and a machine value we can defend?",
+      "summary": "Base every appraisal on current data and a fair value for the machine. A financed machine’s future value is hard to evidence today, so lenders across Ethiopia ask for collateral above the loan. An appraisal’s assumptions are checked at approval; the opportunity is to re-check them on the day of disbursement and through the life of the loan.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "A financed machine’s future value is hard to evidence today, so lenders across Ethiopia ask for collateral above the loan. An appraisal’s assumptions are checked at approval; the opportunity is to re-check them on the day of disbursement and through the life of the loan.\n\nKey facts:\n• 94 in 100 business loans in Ethiopia require collateral\n• 42.8% of small firms that did not seek a loan say collateral kept them away\n• 91,615 notices on the collateral registry: it records the claim, not the machine’s value\n\nSources: World Bank Enterprise Survey, Ethiopia 2025; World Bank, 2024.\n\nNo measured precedent is printed for this challenge. Applicants must still show where their approach, or its core, has worked."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "A machine’s value over its life is estimated from evidence, and an appraisal’s key assumptions are re-checked on the day of disbursement and afterwards.\n\nWhat the twelve-week pilot measures:\n• Resale values for the machines financed most\n• Appraisal assumptions against what happened, on past loans\n• Time taken to value a machine"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Project and lease appraisal files with outcomes; the registry records the claim, not the value.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What DBE makes available:\n• Appraisal files with outcomes\n• The lease book by machine type\n• The collateral registry\n• Records of the World Bank SME finance project ($426.9M lent to 6,259 small businesses)\n\nWhat KAMA offers:\n• Immersion: four weeks inside DBE in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside DBE in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/development-bank-of-ethiopia#challenge-387f1d51-c133-4a8b-9695-22afaad75529"
+    },
+    {
+      "id": "7ab03d72-6805-494d-a64e-8fb801040084",
+      "code": "EABC-01",
+      "enterpriseId": "ethiopian-agricultural-business-corporation",
+      "enterprise": "Ethiopian Agricultural Business Corporation",
+      "sector": "Agriculture",
+      "title": "Know what every district will buy",
+      "question": "How can we know what each district will actually buy, early enough to stock it before planting?",
+      "summary": "Know what every district will buy, and get it there before the rains. Fertiliser is positioned months before the season, on the national estimate. A tested number for what each district will buy would let EABC place stock more precisely. 14 million quintals (1 quintal = 100 kg) carried over from last season are available for this one.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Fertiliser is positioned months before the season, on the national estimate. A tested number for what each district will buy would let EABC place stock more precisely. 14 million quintals (1 quintal = 100 kg) carried over from last season are available for this one.\n\nKey facts:\n• 14M quintals carried over from last season, available for sale before planting\n• 15–16M quintals used by farmers in a year (1 quintal = 100 kg)\n• 5 seasons of plan versus actual purchases on record, ready to compare\n\nSources: State Minister of Agriculture to Parliament, Feb 2026; State Minister of Agriculture, Apr 2026; EABC.\n\nWhere it has been done:\n• Rwanda – Farmers order before the season by phone: 1.5M+ farmers\n• One Acre Fund, Kenya – Inputs on time with training: +34% maize yield in an independent trial\n• Ethio-Seed, Ethiopia – The Ministry already collects seed demand by woreda\nSources: Rwanda Smart Nkunganire; One Acre Fund (IPA trial); Ministry of Agriculture."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "One early, tested number for what each district will buy. EABC places stock by it, and the Ministry gets evidence to refine its estimate.\n\nWhat the twelve-week pilot measures:\n• A tested demand number for every district in the pilot region\n• Stock-outs in the planting weeks, against a control region\n• Stock carried over at season end, against a control region"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: What EABC controls: knowing demand early. Price, regional warehouses and the national reserve are not in scope.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EABC makes available:\n• Five seasons of sales data by district\n• Branches as pilot sites\n• A control region\n\nWhat KAMA offers:\n• Immersion: four weeks inside EABC in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EABC in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-agricultural-business-corporation#challenge-7ab03d72-6805-494d-a64e-8fb801040084"
+    },
+    {
+      "id": "8f6808e8-a465-4a5e-a0d5-ed7ff5bd3468",
+      "code": "EABC-02",
+      "enterpriseId": "ethiopian-agricultural-business-corporation",
+      "enterprise": "Ethiopian Agricultural Business Corporation",
+      "sector": "Agriculture",
+      "title": "Advice for every farmer’s own soil",
+      "question": "How can every farmer know what their own plot needs, and buy the right input for it?",
+      "summary": "Give every farmer advice for their own soil when they buy. Up to 4 in 10 hectares of farmland are acidic. Advice for the farmer’s own plot at the moment of purchase would let each farmer buy what that plot needs, including lime where the soil is acidic.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Up to 4 in 10 hectares of farmland are acidic. Advice for the farmer’s own plot at the moment of purchase would let each farmer buy what that plot needs, including lime where the soil is acidic.\n\nKey facts:\n• Up to 4 in 10 hectares of farmland are acidic (28–43%)\n• 2012–2017 when the national soil map was sampled, at district scale\n• ~76% of the Assosa area below pH 5.5: soil varies inside one district\n\nSources: National soil studies; EthioSIS soil portal; soil survey of Assosa.\n\nWhere it has been done:\n• Kenya – One SMS on soil acidity: lime buyers from 10% to 13% (trial, 4,884 farmers)\n• India – Soil Health Card: farm tests repeated every two to three years\n• Rwanda – Advice built into the system farmers use to order\nSources: Precision Development randomised trial; Government of India; Rwanda Smart Nkunganire."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Start from the national soil map, test the farmer’s own plot, and give advice for that plot at the moment of purchase.\n\nWhat the twelve-week pilot measures:\n• Farmer plots tested, at a cost the farmer or cooperative can afford\n• Purchases that match the plot’s needs, including lime on acidic plots\n• Yields of advised farmers, against a control group"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Starts from the national soil map; adds a test of the farmer’s own plot; advice at the moment of purchase.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EABC makes available:\n• National soil map (748 districts)\n• Blend catalogue and sales data\n• Cooperative counters for pilots\n\nWhat KAMA offers:\n• Immersion: four weeks inside EABC in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EABC in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-agricultural-business-corporation#challenge-8f6808e8-a465-4a5e-a0d5-ed7ff5bd3468"
+    },
+    {
+      "id": "4b436078-2db2-4123-a33b-5511db527ec1",
+      "code": "EABC-03",
+      "enterpriseId": "ethiopian-agricultural-business-corporation",
+      "enterprise": "Ethiopian Agricultural Business Corporation",
+      "sector": "Agriculture",
+      "title": "More working hours from every machine",
+      "question": "How can every tractor and harvester keep working through planting and harvest?",
+      "summary": "Get more working hours from every tractor and harvester in the season. Every tractor and harvester in Ethiopia is in demand in the planting and harvest weeks. Recording why a machine is idle (part, operator, fuel, repair or booking) would let the same machines serve more farmers.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Every tractor and harvester in Ethiopia is in demand in the planting and harvest weeks. Recording why a machine is idle (part, operator, fuel, repair or booking) would let the same machines serve more farmers.\n\nKey facts:\n• 20,000 · 2,700 tractors · combine harvesters in the country\n• 5M hectares ploughed by tractor, about a quarter of cropland\n• 65,000 tractors planned nationally (Ministry of Agriculture)\n\nSources: Ministry of Agriculture; national estimates.\n\nWhere it has been done:\n• Hello Tractor, Nigeria – Booking agents pool farmer demand\n• TROTRO, Ghana – Machines dispatched only for full days\n• Lersha, Ethiopia – Machine booking with inputs\nSources: Company reports."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Know why each machine is idle (part, operator, fuel, repair or booking), fix the cause, and get more work from the same machines.\n\nWhat the twelve-week pilot measures:\n• Every idle hour explained by its cause\n• Working hours per machine, against the first weeks\n• Hectares served by the same machines"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Using the machines the country already has; no new fleet.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EABC makes available:\n• A pilot area and its service point\n• Records of machines sold, serviced or run\n• A named counterpart\n\nWhat KAMA offers:\n• Immersion: four weeks inside EABC in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EABC in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-agricultural-business-corporation#challenge-4b436078-2db2-4123-a33b-5511db527ec1"
+    },
+    {
+      "id": "7b105524-9251-495e-8e9d-2e795040b751",
+      "code": "EEG-01",
+      "enterpriseId": "ethio-engineering-group",
+      "enterprise": "Ethio Engineering Group",
+      "sector": "Manufacturing",
+      "title": "Warning before a machine stops",
+      "question": "How can we see a machine weakening, early enough to fix it before it stops production?",
+      "summary": "Warn us before a machine breaks down and stops production. Ethiopia has set a national target to raise factory capacity use from 67% today to 85% by 2030. Warning before a machine stops is one route to it.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Ethiopia has set a national target to raise factory capacity use from 67% today to 85% by 2030. Warning before a machine stops is one route to it.\n\nKey facts:\n• 67% of capacity used by Ethiopia’s factories today; national target 85% by 2030\n• 30+ major breakdowns a year in one Ethiopian cement plant studied by Mekelle University (2025); 83% of its staff linked downtime to the absence of early warning\n• 3,559 large and medium factories in Ethiopia, each running machines that wear\n\nSources: Prime Minister, Jul 2026; Ten-Year Development Plan; Mekelle University study, 2025; Ethiopian Statistics Service.\n\nWhere it has been done:\n• Infinite Uptime, India – Machine monitoring in about 800 plants, including older heavy-industry sites\n• Ethiopian plant studies – Recommend sensors on critical machines\nEEG itself: already offers predictive maintenance as a service.\nSources: Company report; university studies; EEG website."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "The machines that matter most are watched. Maintenance acts on early signs, and spare parts are ordered before the failure: the route to EEG’s own target of 42% higher capacity use.\n\nWhat the twelve-week pilot measures:\n• Every stoppage recorded with its cause\n• Hours of warning the method would have given on past stoppages\n• Planned repairs in place of sudden stops, against the plant’s records"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: EEG plants as test sites; warning hours measured on past stoppages.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EEG makes available:\n• Working plants as test sites\n• Maintenance and stoppage records\n• Senior engineers\n\nWhat KAMA offers:\n• Immersion: four weeks inside EEG in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EEG in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethio-engineering-group#challenge-7b105524-9251-495e-8e9d-2e795040b751"
+    },
+    {
+      "id": "166d92e6-6aee-4912-b037-b3021b1666a4",
+      "code": "EEG-02",
+      "enterpriseId": "ethio-engineering-group",
+      "enterprise": "Ethio Engineering Group",
+      "sector": "Manufacturing",
+      "title": "Farm machines built in Ethiopia",
+      "question": "How can EEG build farm machines here that smallholder farmers can afford and use?",
+      "summary": "Build farm machines in Ethiopia, under EEG’s brand. Ethiopia plans to triple its tractors per hectare by 2035, mostly for smallholder farmers, and wants them built here through partnerships.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Ethiopia plans to triple its tractors per hectare by 2035, mostly for smallholder farmers, and wants them built here through partnerships.\n\nKey facts:\n• 1.34 → 4.1 tractors per 1,000 hectares, today and the 2035 target\n• 90% of farming households farm under 2 hectares\n• $147M the Ministry’s 10-year budget for local assembly plants, 10 new plants planned\n\nSources: Ministry of Agriculture, National Agricultural Mechanization Strategy 2026–2035.\n\nWhere it has been done:\n• Türkiye – Tractors under licence from 1954; 43,611 made in 2024\n• India – Swaraj tractor designed by a public lab; India sells ~1.2M tractors a year\n• Ethiopia – Two-wheel tractor service providers recovered their investment in about a year\nSources: TürkTraktör; Tractor and Mechanization Association, India; CIMMYT/ACIAR."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "A farm machine is built at an EEG line under EEG’s brand, licensed, co-branded or co-designed with a partner, and tested on smallholder farms. EEG becomes one of the plants in the national plan.\n\nWhat the twelve-week pilot measures:\n• A working machine built at an EEG line\n• Field-tested on named smallholder farms\n• A costed production path against the imported price\n• An access route for smallholder farmers (for example hire or cooperative ownership)"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Any farm machine, any power source; built at an EEG line under EEG’s brand.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What EEG makes available:\n• Adama and Debre Birhan lines\n• Akaki foundry\n• Land for field tests\n• Licensing and co-branding terms\n\nWhat KAMA offers:\n• Immersion: four weeks inside EEG in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside EEG in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethio-engineering-group#challenge-166d92e6-6aee-4912-b037-b3021b1666a4"
+    },
+    {
+      "id": "81b9c0bf-a260-4e16-8a49-f720a08fd8b1",
+      "code": "FAYDAVERSE-01",
+      "enterpriseId": "faydaverse-digital-solutions-enterprise",
+      "enterprise": "FaydaVerse Digital Solutions Enterprise",
+      "sector": "Digital identity",
+      "title": "Failed checks resolved at the counter",
+      "question": "How can every failed Fayda check be caught at the counter and resolved quickly, in the person’s own language?",
+      "summary": "When a Fayda check fails, resolve it at the counter. When a fingerprint, record or FIN (Fayda Identification Number) does not match, the person needs a quick route to a fix. The opportunity is to resolve the case at the counter, in the person’s own language.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "When a fingerprint, record or FIN (Fayda Identification Number) does not match, the person needs a quick route to a fix. The opportunity is to resolve the case at the counter, in the person’s own language.\n\nKey facts:\n• 52.4M people registered on Fayda: half the country relies on one record\n• ~2M identity checks a day by 150+ banks, agencies and companies\n• 30,000+ citizen cases handled every day\n\nSources: FaydaVerse, Oct 2026; World Bank review mission, 2026.\n\nWhere it has been done:\n• India, Aadhaar – 300,000–400,000 update requests a day\n• India, Aadhaar – 92% of complaints resolved within a week\n• FaydaVerse – A multilingual call centre already being set up\nSources: UIDAI; World Bank review mission, 2026."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "A failed check becomes a tracked case at the counter. It is routed to the right fix and closed with a corrected record or a successful re-check, in four languages. It builds on the multilingual call centre FaydaVerse is setting up.\n\nWhat the twelve-week pilot measures:\n• Time from a failed check to resolution\n• Share resolved at first contact\n• Share ending in a corrected record or successful re-check\n• Share tracked under one ID across channels"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Four languages; built on the call centre being set up; anonymised logs kept in Ethiopia.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What FaydaVerse makes available:\n• Anonymised case logs, kept in Ethiopia\n• Test access to the case system\n• Partner service points\n\nWhat KAMA offers:\n• Immersion: four weeks inside FaydaVerse in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside FaydaVerse in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/faydaverse-digital-solutions-enterprise#challenge-81b9c0bf-a260-4e16-8a49-f720a08fd8b1"
+    },
+    {
+      "id": "0f49084f-a0f4-4daf-b92f-285e71c3dc79",
+      "code": "FAYDAVERSE-02",
+      "enterpriseId": "faydaverse-digital-solutions-enterprise",
+      "enterprise": "FaydaVerse Digital Solutions Enterprise",
+      "sector": "Digital identity",
+      "title": "Institutions connected in days",
+      "question": "How can any institution connect to Fayda in days, not weeks, with its questions answered as they arise?",
+      "summary": "Connect any bank or institution to Fayda in days, not weeks. Every institution connects to Fayda to link more than 300 million accounts, and each connection takes about 14 days today. A self-service path would bring that down to days.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Every institution connects to Fayda to link more than 300 million accounts, and each connection takes about 14 days today. A self-service path would bring that down to days.\n\nKey facts:\n• 14 days for one institution to connect to Fayda today\n• 150+ banks, agencies and companies already connected\n• 300M+ bank accounts and wallets the National Bank has ordered linked to Fayda\n\nSources: FaydaVerse; FaydaVerse and EIH, 2026; National Bank of Ethiopia, Dec 2025.\n\nWhere it has been done:\n• Singapore, Myinfo – 1,600+ digital services connected; checklist published up front\n• India, Aadhaar – 12 steps; up to 90 days allowed to connect\n• FaydaVerse – \"If onboarding is complex, the ecosystem will not scale\"\nSources: GovTech Singapore; UIDAI; FaydaVerse, ID4Africa 2026."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Institutions connect themselves through a guided path from request to go-live, with ready-made connectors, a test area and answers in one place. The FaydaVerse team then handles exceptions rather than every step.\n\nWhat the twelve-week pilot measures:\n• Days from request to go-live, against 14\n• Days spent in each onboarding stage\n• Share of requests complete the first time\n• Questions per partner, and how fast answered"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Partner onboarding only, not citizen enrolment.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What FaydaVerse makes available:\n• The partner portal and its records\n• The test area\n• Anonymised partner questions\n\nWhat KAMA offers:\n• Immersion: four weeks inside FaydaVerse in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside FaydaVerse in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/faydaverse-digital-solutions-enterprise#challenge-0f49084f-a0f4-4daf-b92f-285e71c3dc79"
+    },
+    {
+      "id": "5860cddb-1080-4274-9a74-8101d5ca67b7",
+      "code": "FAYDAVERSE-03",
+      "enterpriseId": "faydaverse-digital-solutions-enterprise",
+      "enterprise": "FaydaVerse Digital Solutions Enterprise",
+      "sector": "Digital identity",
+      "title": "A verified ID becomes a credit record",
+      "question": "How can a verified Fayda identity, with the person’s consent, carry their repayment record to any lender?",
+      "summary": "Turn a verified ID into a credit record any lender can use. 2.6% of adults borrowed from a bank or other formal lender in 2024. Millions repay small digital loans, but each record stays with one lender, so the next lender cannot see it.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "2.6% of adults borrowed from a bank or other formal lender in 2024. Millions repay small digital loans, but each record stays with one lender, so the next lender cannot see it.\n\nKey facts:\n• 2.6% of adults borrowed from a bank or other formal lender in 2024\n• 38.8% borrowed from family and friends instead\n• 5.65M people borrowed without collateral on telebirr in 2025/26; the record stays there\n\nSources: World Bank Global Findex 2025; Ethio Telecom, 2026.\n\nWhere it has been done:\n• India – 18.2% of consent-based loans went to people new to credit\n• World Bank study – Mobile-phone usage data predicted repayment: a 2.8× difference in default rates between best- and worst-scored borrowers\n• Kenya, Fuliza – KSh 1.47tn lent to 17.7M customers in a year\nSources: Sahamati, FY2026; Björkegren & Grissen (2020); Safaricom, 2026."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "With consent through Fayda, a person’s repayment record from one lender becomes visible to the next, so someone with no collateral but a good record can borrow from a bank.\n\nWhat the twelve-week pilot measures:\n• Applicants with no record who receive a usable score\n• Approval rate, against a control group\n• On-time repayment of the first instalments\n• Time to a lending decision, and share of consents completed"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: FaydaVerse gives identity and consent; lenders and the credit bureau keep the records; data stays in Ethiopia.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What FaydaVerse makes available:\n• Consent-based ID checks through Fayda\n• A test area\n• Links to partner lenders\n\nWhat KAMA offers:\n• Immersion: four weeks inside FaydaVerse in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside FaydaVerse in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/faydaverse-digital-solutions-enterprise#challenge-5860cddb-1080-4274-9a74-8101d5ca67b7"
+    },
+    {
+      "id": "95b9ec8b-1849-4619-b537-5238c2832130",
+      "code": "ETTE-01",
+      "enterpriseId": "ethiopian-tourist-trading-enterprise",
+      "enterprise": "Ethiopian Tourist Trading Enterprise",
+      "sector": "Tourism & trade",
+      "title": "The artisan’s story in every product",
+      "question": "How can every Ethiopian handmade product carry its artisan and its story, so buyers anywhere choose it and artisans earn more?",
+      "summary": "Take Ethiopian craft to the world, with the artisan’s story in every product. Ethiopian handmade products reach buyers today without the artisan’s name or story. Carrying both would let them sell for what they are worth. ETTE has set a target to raise the share of Ethiopia’s craft traditions on its shelves from 1 in 10 to 3 in 10.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Ethiopian handmade products reach buyers today without the artisan’s name or story. Carrying both would let them sell for what they are worth. ETTE has set a target to raise the share of Ethiopia’s craft traditions on its shelves from 1 in 10 to 3 in 10.\n\nKey facts:\n• 1 in 10 → 3 in 10 of Ethiopia’s craft traditions on ETTE’s shelves: today, and ETTE’s target\n• 1.4 million international visitors a year: the world already comes to meet Ethiopian culture\n• +10% more sales when buyers were told how a product was made, with an 8% higher price held (US field experiment, 2015)\n\nSources: ETTE, 2026; Prime Minister’s report, 2026; Review of Economics and Statistics, 2015 (US field experiment).\n\nWhere it has been done:\n• United States – A label on how coffee was made: sales +10%, price +8% held\n• Morocco – A national craft label; craft exports MAD 1.23bn in 2025\n• Rwanda – Gahaya Links’ handwoven baskets at Macy’s since 2005\nSources: Hainmueller, Hiscox & Sequeira (2015); Morocco Handicrafts Secretariat; Macy’s."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Each product carries its artisan, place and tradition, in the shop and online. ETTE offers far more of Ethiopia’s crafts, and more of the price reaches the artisan.\n\nWhat the twelve-week pilot measures:\n• Price achieved for a product sold with its story, with sales volume maintained\n• Sales against the same product without the story\n• Income per sale to the artisan, recorded for every product"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Test shop against a comparison shop; artisan income recorded per product.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What ETTE makes available:\n• Shops for test and comparison\n• Sales records\n• Artisan and supplier details\n• The handicraft division\n\nWhat KAMA offers:\n• Immersion: four weeks inside ETTE in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside ETTE in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-tourist-trading-enterprise#challenge-95b9ec8b-1849-4619-b537-5238c2832130"
+    },
+    {
+      "id": "0b3b2759-889a-4307-9283-af342b7a928c",
+      "code": "ETTE-02",
+      "enterpriseId": "ethiopian-tourist-trading-enterprise",
+      "enterprise": "Ethiopian Tourist Trading Enterprise",
+      "sector": "Tourism & trade",
+      "title": "A marketplace to the world’s doors",
+      "question": "How can a buyer anywhere order from Ethiopia’s artisans and receive it at the door, with its story, while the artisan is paid?",
+      "summary": "Open Ethiopia’s artisans to buyers anywhere, delivered to the door. A buyer abroad cannot yet order an Ethiopian handmade product online and have it delivered to the door. The payment, export, shipping and service chain behind such a marketplace is what this challenge builds, from Ethiopia.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "A buyer abroad cannot yet order an Ethiopian handmade product online and have it delivered to the door. The payment, export, shipping and service chain behind such a marketplace is what this challenge builds, from Ethiopia.\n\nKey facts:\n• 86.5 million people bought handmade on one marketplace in 2025, spending $10.46bn\n• $1.0M Rwanda’s handwoven basket exports in 2023: what one neighbouring craft sector earns abroad (UN Comtrade)\n• ETB 8,913 the cost when one artisan sends one 1 kg parcel alone from Addis Ababa to the US\n\nSources: Etsy annual report, 2025; UN Comtrade, 2023; Ethiopost price calculator, Oct 2026.\n\nWhere it has been done:\n• Wildberries, Russia – Own logistics: 58,000 pickup points, 79M customers\n• Etsy – 86.5M handmade buyers; a quarter of sales outside the US\n• Amazon Karigar, India – Listing alone did not sell; the logistics and service behind it did\nSources: Wildberries, 2025; Etsy 10-K, 2025; Rest of World, 2024."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "One marketplace from Addis Ababa, ETTE and Ethiopian artisans side by side, with the full chain behind it: story, payment, export, shipping together, duties, returns and service.\n\nWhat the twelve-week pilot measures:\n• Orders delivered abroad, and countries reached\n• Shipping cost per parcel, against sending it alone\n• Delivery time and payment success\n• Income per sale paid to each artisan"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: The full chain: story, payment, export, shipping, duties, returns and service. Measured parcel by parcel.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What ETTE makes available:\n• ETTE’s licence and artisan network\n• Warehouse space\n• Export experience\n• Links to Ethiopost and Ethiopian Cargo\n\nWhat KAMA offers:\n• Immersion: four weeks inside ETTE in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside ETTE in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/ethiopian-tourist-trading-enterprise#challenge-0b3b2759-889a-4307-9283-af342b7a928c"
+    },
+    {
+      "id": "1f92a9da-a0a9-4f3e-b427-c1ce68edcf99",
+      "code": "TOPPAN-01",
+      "enterpriseId": "toppan-security-ethiopia",
+      "enterprise": "TOPPAN Security Ethiopia",
+      "sector": "Security printing",
+      "title": "Clear risk signals for border officers",
+      "question": "How can AI give border officers timely, explainable risk indicators, while a person always decides?",
+      "summary": "Give border officers clear risk signals they can explain, with a person always deciding. Officers decide under time pressure at one of Africa’s busiest hubs. The indicators that help them are held in separate systems today; bringing them together, explained, is the opportunity.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Officers decide under time pressure at one of Africa’s busiest hubs. The indicators that help them are held in separate systems today; bringing them together, explained, is the opportunity.\n\nKey facts:\n• 17.1M passengers carried by Ethiopian Airlines in 2023/24\n• 7.2M travellers served by ICS (Ethiopia’s Immigration and Citizenship Service) in 2024/25\n• 2 hours → minutes visa-on-arrival processing at Bole after ICS reforms\n\nSources: Ethiopian Airlines Group annual report 2023/24; ENA, Jul 2025 and Feb 2026.\n\nWhere it has been done:\n• EU ETIAS – Indicators set in advance; every hit goes to a person\n• EU AI Act – Border risk assessment classed high-risk; human oversight required\nSources: Regulation (EU) 2018/1240; Regulation (EU) 2024/1689."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "The officer sees, in seconds, which traveller needs a closer look and why. Every indicator is explainable and logged; the decision stays human.\n\nWhat the twelve-week pilot measures:\n• Seconds per traveller at the counter, against the baseline\n• Share of indicators an officer can explain\n• Officer override rate, logged"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: No emotion or lie detection; specimen and synthetic records; a test environment in Ethiopia; the decision stays with the officer.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What TOPPAN makes available:\n• Specimen and synthetic traveller records\n• The indicator rules officers already use\n• TOPPAN specialists as counterparts\n• A test environment in Ethiopia\n\nWhat KAMA offers:\n• Immersion: four weeks inside TOPPAN in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside TOPPAN in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/toppan-security-ethiopia#challenge-1f92a9da-a0a9-4f3e-b427-c1ce68edcf99"
+    },
+    {
+      "id": "7895aefc-47df-4988-98a9-6b5446e41582",
+      "code": "TOPPAN-02",
+      "enterpriseId": "toppan-security-ethiopia",
+      "enterprise": "TOPPAN Security Ethiopia",
+      "sector": "Security printing",
+      "title": "Accurate for every skin tone",
+      "question": "How can face recognition work equally well for every traveller, whatever their skin tone?",
+      "summary": "Recognise every face accurately, whatever the skin tone. Face matching is now the standard border check, and it does not yet work equally for everyone. Image capture (camera, lighting and pose) matters as much as the matching software.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "Face matching is now the standard border check, and it does not yet work equally for everyone. Image capture (camera, lighting and pose) matters as much as the matching software.\n\nKey facts:\n• 34.7% vs 0.8% error rates, darker-skinned women vs lighter-skinned men (MIT, Gender Shades)\n• 10–100× higher false positives for some groups, incl. people born in East Africa (NIST, 189 algorithms)\n• 9 vs 17 of the systems tested, the number that met the 95% accuracy target for darker skin and for lighter skin (US DHS, 2022)\n\nSources: Buolamwini & Gebru, 2018; NIST IR 8280, 2019; DHS S&T Biometric Technology Rally, 2022.\n\nNo measured precedent is printed for this challenge. Applicants must still show where their approach, or its core, has worked."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "Accuracy is measured by skin tone on Ethiopian faces, then capture or matching is improved where the gap is.\n\nWhat the twelve-week pilot measures:\n• Match accuracy by skin tone\n• Gap between skin-tone groups, before and after\n• Capture failures at the test point"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Measured on consented or synthetic Ethiopian portrait sets; skin-tone scales, never race labels.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What TOPPAN makes available:\n• Consented or synthetic Ethiopian portrait sets\n• Specimen e-passports and ICAO portrait rules\n• Capture equipment for testing, where available\n• TOPPAN biometrics specialists\n\nWhat KAMA offers:\n• Immersion: four weeks inside TOPPAN in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside TOPPAN in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/toppan-security-ethiopia#challenge-7895aefc-47df-4988-98a9-6b5446e41582"
+    },
+    {
+      "id": "82950349-f361-408d-b0a7-3f7ca0e60af7",
+      "code": "TOPPAN-03",
+      "enterpriseId": "toppan-security-ethiopia",
+      "enterprise": "TOPPAN Security Ethiopia",
+      "sector": "Security printing",
+      "title": "Fake passport photos caught in real time",
+      "question": "How can a border check confirm, in real time, that the passport photo is genuine and matches the traveller?",
+      "summary": "Spot a fake, altered or swapped passport photo, in real time, at the border. The printed passport photo is where swaps and morphs (two faces blended into one) are attempted, and it must be checked in seconds.",
+      "sections": [
+        {
+          "heading": "Challenge Context & Problem",
+          "text": "The printed passport photo is where swaps and morphs (two faces blended into one) are attempted, and it must be checked in seconds.\n\nKey facts:\n• Under 40% of morphs detected when made with software the detector was not trained on; up to 100% when the software is known (NIST, 2025)\n• 72–90% detection when compared against a trusted photo (NIST, 2025)\n• Nov 2024 Ethiopia joined the ICAO Public Key Directory, so chips can be checked\n\nSources: NIST IR 8584, Aug 2025; ICAO PKD participants list.\n\nWhere it has been done:\n• Germany – Digital-only passport photos since May 2025, to stop morphing\n• EU iMARS – Morph-detection tools for border guards, EU-funded\nSources: City of Wiesbaden, 2025; CORDIS project 883356."
+        },
+        {
+          "heading": "Expected Outcome & Pilot Measures",
+          "text": "The officer gets a real-time check of the printed photo against the chip and the traveller, with the decision staying human.\n\nWhat the twelve-week pilot measures:\n• Seconds per document check\n• Altered specimen photos caught, on test sets\n• False alarms on genuine documents"
+        },
+        {
+          "heading": "Key Requirements",
+          "text": "Scope: Built on specimens and synthetic attacks only; data and models stay in Ethiopia.\nRespond to this challenge only: one challenge per application (Track 1A).\nApply alone or as a team of up to three; every team member completes the short team assessment within 48 hours of submitting.\nAnswer the Venture Blueprint (S1–S7) and the first-four-weeks plan (P1–P4), and point to evidence wherever you can."
+        },
+        {
+          "heading": "Resources & Enterprise Support",
+          "text": "What TOPPAN makes available:\n• Specimen e-passports, data page and chip image\n• ICAO Doc 9303 and portrait specifications\n• Genuine and altered specimen photo sets\n• TOPPAN document-security specialists\n\nWhat KAMA offers:\n• Immersion: four weeks inside TOPPAN in Addis Ababa, accommodation provided.\n• Pilot: twelve weeks on real operations inside the enterprise, with pilot resource support.\n• Commercialisation: three months of support and connections to growth capital.\n• Terms: no fee and no equity. Pilot and intellectual-property terms are set out in the programme agreement on kama.et.\n\nQuestions: info@kama.et"
+        },
+        {
+          "heading": "Pilot Timeline",
+          "text": "Applications: open on kama.et until the close date published there.\nSelection: application review, then a short team assessment within 48 hours of submitting, then the Selection Committee.\nImmersion: four weeks inside TOPPAN in Addis Ababa.\nPilot: twelve weeks on real operations.\nCommercialisation: three months of support after the pilot."
+        }
+      ],
+      "sourceUrl": "https://apply.kama.et/enterprises/toppan-security-ethiopia#challenge-82950349-f361-408d-b0a7-3f7ca0e60af7"
+    }
+  ]
+}

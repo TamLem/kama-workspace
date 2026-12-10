@@ -373,6 +373,7 @@ function NotesPane({
         placeholder="Add your working notes…"
         limit={100_000}
         initialMode="visual"
+        size="large"
         onChange={setDraft}
       />
       <p className="notes-caption" role="status">

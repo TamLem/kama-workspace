@@ -81,16 +81,6 @@ export function mountMarkdownEditor(host, {
     return control;
   }
 
-  const linkTools = document.createElement('div');
-  linkTools.className = 'markdown-link-tools';
-  linkTools.hidden = true;
-  const linkInput = document.createElement('input');
-  linkInput.type = 'text';
-  linkInput.inputMode = 'url';
-  linkInput.placeholder = 'https://';
-  linkInput.setAttribute('aria-label', 'Link URL');
-  linkTools.append(linkInput);
-
   const visual = document.createElement('div');
   visual.className = 'markdown-visual markdown-body';
   const source = document.createElement('textarea');
@@ -99,6 +89,7 @@ export function mountMarkdownEditor(host, {
   source.placeholder = placeholder;
   source.maxLength = limit;
   source.spellcheck = false;
+  source.rows = 8;
   source.value = markdown;
 
   const message = document.createElement('div');
@@ -161,7 +152,6 @@ export function mountMarkdownEditor(host, {
     const action = index < 3 ? () => run(command) : command;
     return [button(visualControls, label, content, action), isActive];
   });
-  button(visualControls, 'Add link', 'Link', () => openLink());
   const undoButton = button(visualControls, 'Undo formatting or text', '↶', () => run(undo));
   const redoButton = button(visualControls, 'Redo formatting or text', '↷', () => run(redo));
 
@@ -169,56 +159,12 @@ export function mountMarkdownEditor(host, {
     run(activeBlock(type) ? liftListItem(nodes.list_item) : wrapInList(type));
   }
 
-  function openLink() {
-    linkInput.value = '';
-    linkTools.hidden = false;
-    linkInput.focus();
-    report();
-    return true;
-  }
-
-  function closeLink() {
-    linkTools.hidden = true;
-    report();
-    view.focus();
-  }
-
-  function insertLink() {
-    const href = linkInput.value.trim();
-    if (!validLink(href)) {
-      report('Enter a link that starts with https://, http://, or mailto:.');
-      linkInput.focus();
-      return;
-    }
-    const {selection, tr} = view.state;
-    const link = marks.link.create({href});
-    if (selection.empty) {
-      tr.replaceSelectionWith(schema.text(href, [link]), false);
-    } else {
-      tr.removeMark(selection.from, selection.to, marks.link);
-      tr.addMark(selection.from, selection.to, link);
-    }
-    closeLink();
-    view.dispatch(tr.scrollIntoView());
-  }
-
-  button(linkTools, 'Insert link', 'Insert', insertLink);
-  button(linkTools, 'Cancel link', 'Cancel', closeLink);
-  linkInput.addEventListener('keydown', event => {
-    if (event.key === 'Enter' || event.key === 'Escape') {
-      event.preventDefault();
-      event.stopPropagation();
-      if (event.key === 'Enter') insertLink();
-      else closeLink();
-    }
-  });
-
   const modes = document.createElement('div');
   modes.className = 'markdown-modes';
   const visualMode = button(modes, 'Visual editing', 'Visual', () => changeMode('visual'));
   const sourceMode = button(modes, 'Source editing', 'Source', () => changeMode('source'));
   toolbar.append(modes);
-  host.replaceChildren(toolbar, linkTools, visual, source, message);
+  host.replaceChildren(toolbar, visual, source, message);
   host.classList.add('markdown-editor');
 
   function makeState() {
@@ -243,7 +189,6 @@ export function mountMarkdownEditor(host, {
         keymap({
           'Mod-b': toggleMark(marks.strong),
           'Mod-i': toggleMark(marks.em),
-          'Mod-k': openLink,
           'Mod-z': undo,
           'Mod-Shift-z': redo,
           'Mod-y': redo,
@@ -301,7 +246,6 @@ export function mountMarkdownEditor(host, {
     visual.hidden = mode !== 'visual';
     source.hidden = mode !== 'source';
     visualControls.hidden = mode !== 'visual';
-    linkTools.hidden = true;
     visualMode.setAttribute('aria-pressed', String(mode === 'visual'));
     sourceMode.setAttribute('aria-pressed', String(mode === 'source'));
     report();

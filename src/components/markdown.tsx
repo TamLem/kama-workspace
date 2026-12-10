@@ -43,10 +43,11 @@ type EditorProps = {
   placeholder?: string;
   limit?: number;
   initialMode?: "visual" | "source";
+  size?: "default" | "large";
   onChange: (value: string) => void;
 };
 
-export function MarkdownEditor({ label, value, placeholder, limit, initialMode, onChange }: EditorProps) {
+export function MarkdownEditor({ label, value, placeholder, limit, initialMode, size = "default", onChange }: EditorProps) {
   const host = useRef<HTMLDivElement>(null);
   const changeRef = useRef(onChange);
   changeRef.current = onChange;
@@ -66,5 +67,5 @@ export function MarkdownEditor({ label, value, placeholder, limit, initialMode, 
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  return <div className="markdown-host" ref={host} />;
+  return <div className={`markdown-host ${size === "large" ? "markdown-host-large" : ""}`.trim()} ref={host} />;
 }

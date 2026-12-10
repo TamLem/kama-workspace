@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Icon, type IconName } from "@/components/icons";
 import { Markdown, MarkdownEditor, Paragraphs } from "@/components/markdown";
 import type { Challenge, ChallengeRecord, Comment, Proposal, Resource, Status } from "@/lib/types";
@@ -307,12 +307,39 @@ function NotesPane({
   const [draft, setDraft] = useState(record.notes);
   const [status, setStatus] = useState("");
   const [saving, setSaving] = useState(false);
+  const [editorEpoch, setEditorEpoch] = useState(0);
+  const serverNotesRef = useRef(record.notes);
+  const draftRef = useRef(record.notes);
+  const savedRef = useRef<string | null>(null);
   const dirty = draft !== record.notes;
+  draftRef.current = draft;
 
   useEffect(() => {
+    const previous = serverNotesRef.current;
+    serverNotesRef.current = record.notes;
+
+    if (record.notes === savedRef.current) {
+      savedRef.current = null;
+      return;
+    }
+    if (draftRef.current === previous) {
+      // No unsaved draft: accept the new server value and remount the editor.
+      setDraft(record.notes);
+      setEditorEpoch((value) => value + 1);
+      setStatus("");
+    } else if (record.notes !== previous) {
+      setStatus("This note changed elsewhere. Your draft is kept.");
+    }
+  }, [record.notes]);
+
+  useEffect(() => {
+    serverNotesRef.current = record.notes;
+    draftRef.current = record.notes;
+    savedRef.current = null;
     setDraft(record.notes);
+    setEditorEpoch((value) => value + 1);
     setStatus("");
-  }, [challengeId, record.notes]);
+  }, [challengeId]);
 
   return (
     <>
@@ -324,10 +351,12 @@ function NotesPane({
           disabled={!dirty || saving}
           onClick={async () => {
             setSaving(true);
+            savedRef.current = draft;
             try {
               await onSave(draft);
               setStatus("Note saved.");
             } catch (error) {
+              savedRef.current = null;
               setStatus(error instanceof Error ? error.message : "Could not save the note.");
             } finally {
               setSaving(false);
@@ -338,13 +367,13 @@ function NotesPane({
         </button>
       </div>
       <MarkdownEditor
-        key={`${challengeId}-notes`}
+        key={`${challengeId}-notes-${editorEpoch}`}
         label="Working notes"
         value={record.notes}
         placeholder="Add your working notes…"
         limit={100_000}
         allowPreview
-        initialMode={record.notes.trim() ? "preview" : "visual"}
+        initialMode={record.notes.trim() ? "split" : "visual"}
         onChange={setDraft}
       />
       <p className="notes-caption" role="status">

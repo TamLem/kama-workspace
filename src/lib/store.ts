@@ -12,6 +12,7 @@ const knownIds = new Set(catalog.challenges.map((challenge) => challenge.id));
 type Driver = {
   kind: "postgres" | "sqlite";
   load(): Promise<{ revision: number; updatedAt: string | null; workspace: Workspace } | null>;
+  revision(): Promise<number>;
   insert(workspace: Workspace): Promise<boolean>;
   save(expectedRevision: number, workspace: Workspace): Promise<boolean>;
 };
@@ -43,6 +44,11 @@ export async function readWorkspace(): Promise<Workspace> {
   const raced = await driver.load();
   if (!raced) throw new Error("Cannot initialise the workspace store.");
   return raced.workspace;
+}
+
+/** Cheap check used by the browser's live-sync poll. */
+export async function readWorkspaceRevision(): Promise<number> {
+  return (await getDriver()).revision();
 }
 
 /**
@@ -117,6 +123,12 @@ async function createSqliteDriver(): Promise<Driver> {
         workspace: { ...workspace, revision: Number(row.revision), updatedAt: row.updated_at },
       };
     },
+    async revision() {
+      const row = database
+        .prepare(`select revision from ${TABLE} where id = ?`)
+        .get(ROW_ID) as { revision: number } | undefined;
+      return row ? Number(row.revision) : 0;
+    },
     async insert(workspace) {
       const result = database
         .prepare(`insert or ignore into ${TABLE} (id, revision, updated_at, data) values (?, ?, ?, ?)`)
@@ -174,6 +186,11 @@ async function createPostgresDriver(url: string): Promise<Driver> {
         updatedAt,
         workspace: { ...workspace, revision: Number(row.revision), updatedAt },
       };
+    },
+    async revision() {
+      const result = await pool.query(`select revision from ${TABLE} where id = $1`, [ROW_ID]);
+      const row = result.rows[0] as { revision: number } | undefined;
+      return row ? Number(row.revision) : 0;
     },
     async insert(workspace) {
       const result = await pool.query(

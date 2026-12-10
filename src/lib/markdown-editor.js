@@ -56,6 +56,8 @@ export function mountMarkdownEditor(host, {
   let markdown = value;
   let visualMarkdown = value;
   let mode;
+  let syncingSource = false;
+  let sourceTimer;
   const toolbar = document.createElement('div');
   toolbar.className = 'markdown-toolbar';
   toolbar.setAttribute('role', 'group');
@@ -108,6 +110,10 @@ export function mountMarkdownEditor(host, {
   source.spellcheck = false;
   source.value = markdown;
 
+  const panes = document.createElement('div');
+  panes.className = 'markdown-panes';
+  panes.append(visual, source);
+
   const message = document.createElement('div');
   message.className = 'markdown-message';
   message.setAttribute('role', 'status');
@@ -116,6 +122,7 @@ export function mountMarkdownEditor(host, {
   function update(value) {
     if (value === markdown) return;
     markdown = value;
+    if (mode === 'split' && document.activeElement !== source) source.value = markdown;
     onChange(markdown);
   }
 
@@ -224,9 +231,10 @@ export function mountMarkdownEditor(host, {
   modes.className = 'markdown-modes';
   const visualMode = button(modes, 'Visual editor', 'Visual', () => changeMode('visual'));
   const sourceMode = button(modes, 'Markdown source', 'Markdown', () => changeMode('source'));
+  const splitMode = button(modes, 'Visual editor and Markdown source', 'Split', () => changeMode('split'));
   const previewMode = preview ? button(modes, 'Preview', 'Preview', () => changeMode('preview')) : null;
   toolbar.append(modes);
-  host.replaceChildren(toolbar, linkTools, visual, source, ...(preview ? [preview] : []), message);
+  host.replaceChildren(toolbar, linkTools, panes, ...(preview ? [preview] : []), message);
   host.classList.add('markdown-editor');
 
   function makeState() {
@@ -277,7 +285,7 @@ export function mountMarkdownEditor(host, {
       view.updateState(view.state.apply(transaction));
       if (!previous.eq(view.state.doc)) {
         visualMarkdown = toMarkdown(view.state.doc);
-        update(visualMarkdown);
+        if (!syncingSource) update(visualMarkdown);
       }
       refreshToolbar();
     },
@@ -300,21 +308,26 @@ export function mountMarkdownEditor(host, {
       return;
     }
     mode = nextMode;
-    if (mode === 'visual' && markdown !== visualMarkdown) {
+    if ((mode === 'visual' || mode === 'split') && markdown !== visualMarkdown) {
       view.updateState(makeState());
       visualMarkdown = markdown;
     }
-    if (mode === 'source') source.value = markdown;
+    if (mode === 'source' || mode === 'split') source.value = markdown;
     if (mode === 'preview') {
       preview.innerHTML = markdown.trim() ? markdownHtml(markdown) : '<p class="markdown-preview-empty">No notes yet.</p>';
     }
-    visual.hidden = mode !== 'visual';
-    source.hidden = mode !== 'source';
+    const showVisual = mode === 'visual' || mode === 'split';
+    const showSource = mode === 'source' || mode === 'split';
+    panes.hidden = mode === 'preview';
+    panes.classList.toggle('is-split', mode === 'split');
+    visual.hidden = !showVisual;
+    source.hidden = !showSource;
     if (preview) preview.hidden = mode !== 'preview';
-    visualControls.hidden = mode !== 'visual';
+    visualControls.hidden = mode === 'source' || mode === 'preview';
     linkTools.hidden = true;
     visualMode.setAttribute('aria-pressed', String(mode === 'visual'));
     sourceMode.setAttribute('aria-pressed', String(mode === 'source'));
+    splitMode.setAttribute('aria-pressed', String(mode === 'split'));
     previewMode?.setAttribute('aria-pressed', String(mode === 'preview'));
     report();
     refreshToolbar();
@@ -327,13 +340,30 @@ export function mountMarkdownEditor(host, {
     else view.focus();
   }
 
-  source.addEventListener('input', () => update(source.value));
-  changeMode(initialMode, false);
+  source.addEventListener('input', () => {
+    update(source.value);
+    if (mode !== 'split') return;
+    window.clearTimeout(sourceTimer);
+    sourceTimer = window.setTimeout(() => {
+      if (mode !== 'split') return;
+      const next = parser.parse(markdown);
+      syncingSource = true;
+      view.dispatch(view.state.tr.replaceWith(0, view.state.doc.content.size, next.content));
+      visualMarkdown = markdown;
+      syncingSource = false;
+      refreshToolbar();
+    }, 220);
+  });
+  changeMode(initialMode === 'markdown' ? 'source' : initialMode, false);
 
   return {
     get value() { return markdown; },
     focus: focusMode,
     setMode: changeMode,
-    destroy: () => { view.destroy(); host.replaceChildren(); },
+    destroy: () => {
+      window.clearTimeout(sourceTimer);
+      view.destroy();
+      host.replaceChildren();
+    },
   };
 }

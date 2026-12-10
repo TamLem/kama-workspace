@@ -43,7 +43,7 @@ type EditorProps = {
   placeholder?: string;
   limit?: number;
   allowPreview?: boolean;
-  initialMode?: "visual" | "markdown" | "preview";
+  initialMode?: "visual" | "markdown" | "source" | "split" | "preview";
   onChange: (value: string) => void;
 };
 

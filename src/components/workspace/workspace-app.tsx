@@ -15,6 +15,7 @@ import { Reader, type ReaderActions, type ReaderTab } from "./reader";
 import { WorkspaceSidebar } from "./sidebar";
 
 type SaveState = "saved" | "saving" | "error";
+type SyncState = "live" | "syncing" | "offline";
 
 type ApiResponse = { data: any; error: { message?: string } | null };
 
@@ -45,11 +46,13 @@ export function WorkspaceApp({
   const [tab, setTab] = useState<ReaderTab>("brief");
   const [mobileView, setMobileView] = useState<"list" | "reader">("list");
   const [saveState, setSaveState] = useState<SaveState>("saved");
+  const [syncState, setSyncState] = useState<SyncState>("live");
   const [toast, setToast] = useState<string | null>(null);
   const [chatOpen, setChatOpen] = useState(false);
   const [reference, setReference] = useState<{ open: boolean; resource?: Resource }>({ open: false });
   const [importOpen, setImportOpen] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
+  const revisionRef = useRef(initialWorkspace.revision);
 
   const items = useMemo(
     () =>
@@ -135,6 +138,80 @@ export function WorkspaceApp({
     return () => window.clearTimeout(timer);
   }, [toast]);
 
+  useEffect(() => {
+    revisionRef.current = Math.max(revisionRef.current, workspace.revision);
+  }, [workspace.revision]);
+
+  // The workspace is written by three callers: this tab, the chat agent, and
+  // external MCP agents. Poll a cheap revision endpoint and pull the full state
+  // only when another writer moved it.
+  useEffect(() => {
+    let cancelled = false;
+    let timer: number | undefined;
+    let inFlight = false;
+
+    function schedule() {
+      if (!cancelled) timer = window.setTimeout(sync, 2500);
+    }
+
+    async function sync() {
+      if (cancelled || inFlight) return;
+      if (document.visibilityState === "hidden") {
+        schedule();
+        return;
+      }
+      inFlight = true;
+      try {
+        const current = await (apiClient.workspace.revision.get() as Promise<ApiResponse>);
+        if (current.error) {
+          setSyncState("offline");
+          return;
+        }
+        const revision = Number(current.data?.revision ?? 0);
+        if (revision > revisionRef.current) {
+          setSyncState("syncing");
+          const latest = await (apiClient.workspace.get() as Promise<ApiResponse>);
+          if (latest.error || !latest.data?.workspace) {
+            setSyncState("offline");
+            return;
+          }
+          applyWorkspace(latest.data.workspace as Workspace);
+          setSyncState("live");
+          setToast("Workspace updated by an agent.");
+        } else {
+          setSyncState("live");
+        }
+      } catch {
+        setSyncState("offline");
+      } finally {
+        inFlight = false;
+        schedule();
+      }
+    }
+
+    function onVisibilityChange() {
+      if (document.visibilityState === "visible") {
+        window.clearTimeout(timer);
+        void sync();
+      }
+    }
+
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    schedule();
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+    // The poll only needs the stable setters and the API client.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  function applyWorkspace(next: Workspace) {
+    revisionRef.current = Math.max(revisionRef.current, next.revision);
+    setWorkspace((previous) => (next.revision >= previous.revision ? next : previous));
+  }
+
   async function run(request: Promise<ApiResponse>, success?: string) {
     setSaveState("saving");
     try {
@@ -145,10 +222,10 @@ export function WorkspaceApp({
         return null;
       }
       if (data?.workspace) {
-        setWorkspace(data.workspace as Workspace);
+        applyWorkspace(data.workspace as Workspace);
       } else {
         const latest = await (apiClient.workspace.get() as Promise<ApiResponse>);
-        if (latest.data?.workspace) setWorkspace(latest.data.workspace as Workspace);
+        if (latest.data?.workspace) applyWorkspace(latest.data.workspace as Workspace);
       }
       setSaveState("saved");
       if (success) setToast(success);
@@ -325,6 +402,10 @@ export function WorkspaceApp({
             Workspace <span>/</span> <strong>Challenge review</strong>
           </div>
           <div className="topbar-actions">
+            <span className={`live-state ${syncState}`} role="status" title="Workspace live sync">
+              <span className="live-dot" />
+              {syncState === "live" ? "Live" : syncState === "syncing" ? "Updating…" : "Offline"}
+            </span>
             <span className={`save-state ${saveState}`} role="status">
               {saveState === "saving" ? "Saving…" : saveState === "error" ? "Save failed" : "Saved"}
             </span>

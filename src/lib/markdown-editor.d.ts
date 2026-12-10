@@ -8,7 +8,7 @@ export function mountMarkdownEditor(
     limit?: number;
     onChange?: (value: string) => void;
     allowPreview?: boolean;
-    initialMode?: "visual" | "markdown" | "preview";
+    initialMode?: "visual" | "markdown" | "source" | "split" | "preview";
   },
 ): {
   readonly value: string;

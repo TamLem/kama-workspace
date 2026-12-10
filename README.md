@@ -17,6 +17,8 @@ Read the briefs, keep notes, add dated comments and references, tag them, build 
 - **Public briefs** — a browseable index and one server-rendered page per challenge.
 - **Agent-readable pages** — every brief answers at `/challenges/<code>.md`, with `?outline`, `?section=`, `?max_tokens=`, and `Accept: text/markdown`.
 - **A private workspace** — status, longlist, shortlist, tags, notes, comments, references, progress, export and restore.
+- **Live sync** — changes made through the agent or MCP appear in the open workspace within a few seconds, without a refresh.
+- **Split Markdown editor** — the visual editor and Markdown source side by side, with edits synced in both directions.
 - **A review agent** — chat with tools that can search, read, compare, and *propose* changes.
 - **Human confirmation** — the agent cannot write directly. In-app changes are proposals that the owner applies from the workspace or the chat card.
 - **MCP for external agents** — Claude Code, Codex, or any MCP client can read and update the workspace through `/api/mcp`, with a bearer token and a per-request tool allowlist.
@@ -242,6 +244,10 @@ The workspace is one optimistic-concurrency row:
 - `data` JSONB
 
 Writes use `UPDATE ... WHERE revision = expected`, so a stale tab gets a conflict instead of overwriting newer notes. See `src/lib/store.ts`.
+
+### Live updates
+
+The browser polls `GET /api/workspace/revision` every 2.5 seconds. If the revision moved, it fetches the full workspace once and replaces the client state. Chat tool calls and MCP writes go through the same store, so external changes show up without a reload. An unsaved note draft is kept if the agent changes that note, with a warning; otherwise the new server value is loaded.
 
 ### Proposals
 

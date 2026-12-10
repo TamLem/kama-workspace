@@ -22,6 +22,7 @@ import type { POST as POST_workspace_proposals } from "../app/api/workspace/prop
 import type { POST as POST_workspace_proposals__id__confirm } from "../app/api/workspace/proposals/[id]/confirm/route";
 import type { POST as POST_workspace_proposals__id__dismiss } from "../app/api/workspace/proposals/[id]/dismiss/route";
 import type { POST as POST_workspace_references } from "../app/api/workspace/references/route";
+import type { GET as GET_workspace_revision } from "../app/api/workspace/revision/route";
 import type { GET as GET_workspace_search } from "../app/api/workspace/search/route";
 import type { GET as GET_workspace_stats } from "../app/api/workspace/stats/route";
 import type { POST as POST_workspace_status } from "../app/api/workspace/status/route";
@@ -70,6 +71,9 @@ export type APIRouter = PluginAPIRouter<typeof FarmPluginConfig0> & {
     };
     references: {
       post: typeof POST_workspace_references;
+    };
+    revision: {
+      get: typeof GET_workspace_revision;
     };
     search: {
       get: typeof GET_workspace_search;
@@ -143,6 +147,10 @@ export const apiRoutes = [
   {
     path: "/api/workspace/references",
     methods: ["POST"],
+  },
+  {
+    path: "/api/workspace/revision",
+    methods: ["GET"],
   },
   {
     path: "/api/workspace/search",

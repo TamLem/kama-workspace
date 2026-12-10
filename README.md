@@ -18,7 +18,7 @@ Read the briefs, keep notes, add dated comments and references, tag them, build 
 - **Agent-readable pages** — every brief answers at `/challenges/<code>.md`, with `?outline`, `?section=`, `?max_tokens=`, and `Accept: text/markdown`.
 - **A private workspace** — status, longlist, shortlist, tags, notes, comments, references, progress, export and restore.
 - **Live sync** — changes made through the agent or MCP appear in the open workspace within a few seconds, without a refresh.
-- **Split Markdown editor** — the visual editor and Markdown source side by side, with edits synced in both directions.
+- **Visual and source editor** — switch between formatting directly in the page and editing the Markdown source. It opens in visual mode.
 - **A review agent** — chat with tools that can search, read, compare, and *propose* changes.
 - **Human confirmation** — the agent cannot write directly. In-app changes are proposals that the owner applies from the workspace or the chat card.
 - **MCP for external agents** — Claude Code, Codex, or any MCP client can read and update the workspace through `/api/mcp`, with a bearer token and a per-request tool allowlist.

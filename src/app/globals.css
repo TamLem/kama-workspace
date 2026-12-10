@@ -2168,8 +2168,7 @@ dialog::backdrop {
   border-radius: 7px 7px 0 0;
 }
 
-.markdown-host .markdown-editor,
-.markdown-host .markdown-preview {
+.markdown-host .markdown-editor {
   min-height: 180px;
 }
 

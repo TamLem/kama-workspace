@@ -372,8 +372,7 @@ function NotesPane({
         value={record.notes}
         placeholder="Add your working notes…"
         limit={100_000}
-        allowPreview
-        initialMode={record.notes.trim() ? "split" : "visual"}
+        initialMode="visual"
         onChange={setDraft}
       />
       <p className="notes-caption" role="status">

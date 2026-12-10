@@ -70,8 +70,7 @@
 .markdown-message { padding: 5px 12px 10px; color: #875022; font-size: 13px; }
 
 .markdown-visual .ProseMirror,
-.markdown-editor .markdown-source,
-.markdown-preview {
+.markdown-editor .markdown-source {
   width: 100%;
   min-height: var(--editor-height);
   max-height: min(55dvh, 480px);
@@ -91,10 +90,10 @@
 }
 
 .markdown-visual .ProseMirror:focus,
-.markdown-editor .markdown-source:focus,
-.markdown-preview:focus { outline: none; }
+.markdown-editor .markdown-source:focus { outline: none; }
 
-.markdown-preview-empty { color: var(--muted); }
+.markdown-editor .markdown-visual[hidden],
+.markdown-editor .markdown-source[hidden] { display: none !important; }
 
 .markdown-visual.is-empty .ProseMirror::before {
   position: absolute;
@@ -161,47 +160,3 @@
 .markdown-body .markdown-image { color: var(--muted); font-style: italic; }
 .markdown-body > :first-child, .markdown-body .ProseMirror > :first-child { margin-top: 0; }
 .markdown-body > :last-child, .markdown-body .ProseMirror > :last-child, .markdown-body li > :last-child { margin-bottom: 0; }
-
-/* Split view: the visual editor and the Markdown source share one surface. */
-.markdown-panes { display: block; }
-.markdown-panes[hidden] { display: none; }
-
-.markdown-panes.is-split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-}
-
-.markdown-panes.is-split .markdown-visual {
-  min-width: 0;
-  border-right: 1px solid var(--line);
-}
-
-.markdown-panes.is-split .markdown-visual .ProseMirror,
-.markdown-panes.is-split .markdown-source {
-  min-height: var(--editor-height);
-  max-height: min(55dvh, 480px);
-}
-
-.markdown-panes.is-split .markdown-source {
-  min-width: 0;
-  resize: none;
-  border-radius: 0;
-  background: #fbfcfb;
-  font-size: 12.5px;
-  line-height: 1.55;
-}
-
-.markdown-panes.is-split .markdown-visual .ProseMirror {
-  border-radius: 0;
-}
-
-@media (max-width: 720px) {
-  .markdown-panes.is-split {
-    grid-template-columns: 1fr;
-  }
-
-  .markdown-panes.is-split .markdown-visual {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-}

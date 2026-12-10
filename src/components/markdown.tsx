@@ -42,12 +42,11 @@ type EditorProps = {
   value: string;
   placeholder?: string;
   limit?: number;
-  allowPreview?: boolean;
-  initialMode?: "visual" | "markdown" | "source" | "split" | "preview";
+  initialMode?: "visual" | "source";
   onChange: (value: string) => void;
 };
 
-export function MarkdownEditor({ label, value, placeholder, limit, allowPreview, initialMode, onChange }: EditorProps) {
+export function MarkdownEditor({ label, value, placeholder, limit, initialMode, onChange }: EditorProps) {
   const host = useRef<HTMLDivElement>(null);
   const changeRef = useRef(onChange);
   changeRef.current = onChange;
@@ -59,7 +58,6 @@ export function MarkdownEditor({ label, value, placeholder, limit, allowPreview,
       value,
       placeholder,
       limit,
-      allowPreview,
       initialMode,
       onChange: (next) => changeRef.current(next),
     });

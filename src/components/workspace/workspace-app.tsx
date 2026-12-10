@@ -151,7 +151,7 @@ export function WorkspaceApp({
     let inFlight = false;
 
     function schedule() {
-      if (!cancelled) timer = window.setTimeout(sync, 2500);
+      if (!cancelled) timer = window.setTimeout(sync, 5000);
     }
 
     async function sync() {

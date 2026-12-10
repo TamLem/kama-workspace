@@ -247,7 +247,7 @@ Writes use `UPDATE ... WHERE revision = expected`, so a stale tab gets a conflic
 
 ### Live updates
 
-The browser polls `GET /api/workspace/revision` every 2.5 seconds. If the revision moved, it fetches the full workspace once and replaces the client state. Chat tool calls and MCP writes go through the same store, so external changes show up without a reload. An unsaved note draft is kept if the agent changes that note, with a warning; otherwise the new server value is loaded.
+The browser polls `GET /api/workspace/revision` every 5 seconds. If the revision moved, it fetches the full workspace once and replaces the client state. Chat tool calls and MCP writes go through the same store, so external changes show up without a reload. An unsaved note draft is kept if the agent changes that note, with a warning; otherwise the new server value is loaded.
 
 ### Proposals
 

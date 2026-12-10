@@ -1,5 +1,7 @@
 # KAMA Workspace
 
+[![CI](https://github.com/TamLem/kama-workspace/actions/workflows/ci.yml/badge.svg)](https://github.com/TamLem/kama-workspace/actions/workflows/ci.yml)
+
 A private review workspace for the 21 published **KAMA 2026** challenge briefs, rebuilt on [Farm.js](https://farmjs.dev).
 
 Read the briefs, keep notes, add dated comments and references, tag them, build a longlist and shortlist, and work through the set with an AI review partner. The same operations are exposed to external agents through an authenticated MCP server.

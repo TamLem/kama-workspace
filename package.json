@@ -70,5 +70,13 @@
     "agent",
     "react",
     "vercel"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TamLem/kama-workspace.git"
+  },
+  "homepage": "https://github.com/TamLem/kama-workspace#readme",
+  "bugs": {
+    "url": "https://github.com/TamLem/kama-workspace/issues"
+  }
 }
